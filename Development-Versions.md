@@ -1,4 +1,4 @@
-     Version 3.0 - Exponents
+     Version 3.0 - Exponents and 2.1 Edge Case Handling
 
 ***
     Version 2.1 - Refine Order of Operations for the 4 Symbols | 5/26/2026
