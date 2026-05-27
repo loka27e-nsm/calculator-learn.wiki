@@ -3,7 +3,7 @@
 ***
      Version 2.0- Order of Operations and Edge Case Handling | 5/28/2026
 
-* Order of operations 
+* Order of operations Implemented
 * Only one multiplication or division symbol can be in equation
 * Edge cases for linear handled
 * Linear with multiple division/multiplication symbols will now bug
