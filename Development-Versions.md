@@ -1,7 +1,13 @@
-     Version 3.0 - Refine Order of Operations for the 4 Symbols 
+    Version 3.0 - Exponents
+
+***
+     Version 2.1 - Refine Order of Operations for the 4 Symbols | 5/26/2026
+
+* Order of operations limitations handled
+* Edge case not handled
      
 ***
-     Version 2.0- Order of Operations and Edge Case Handling | 5/28/2026
+     Version 2.0- Order of Operations and Edge Case Handling | 5/26/2026
 
 * Order of operations Implemented
 * Only one multiplication or division symbol can be in equation
