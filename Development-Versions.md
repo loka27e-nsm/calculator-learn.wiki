@@ -1,7 +1,7 @@
-    Version 3.0 - Exponents
+     Version 3.0 - Exponents
 
 ***
-     Version 2.1 - Refine Order of Operations for the 4 Symbols | 5/26/2026
+    Version 2.1 - Refine Order of Operations for the 4 Symbols | 5/26/2026
 
 * Order of operations limitations handled
 * Edge case not handled
