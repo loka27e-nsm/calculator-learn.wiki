@@ -1,4 +1,9 @@
-     Version 3.0 - Exponents and 2.1 Edge Case Handling
+   Version 4.0 - Parentheses, Help Function, and Potential Edge Case Handling
+***     
+   Version 3.0 - Exponents and 2.1 Edge Case Handling
+
+* Exponents added
+* Edge case not handled
 
 ***
     Version 2.1 - Refine Order of Operations for the 4 Symbols | 5/26/2026
