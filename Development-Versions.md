@@ -1,6 +1,6 @@
-   Version 4.0 - Parentheses, Help Function, and Potential Edge Case Handling
+    Version 4.0 - Parentheses, Help Function, and Potential Edge Case Handling
 ***     
-   Version 3.0 - Exponents and 2.1 Edge Case Handling
+    Version 3.0 - Exponents and 2.1 Edge Case Handling
 
 * Exponents added
 * Edge case not handled
