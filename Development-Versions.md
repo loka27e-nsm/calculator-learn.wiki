@@ -1,7 +1,7 @@
     Version 4.0 - Parentheses, Help Function, and Potential Edge Case Handling
 
 ***     
-    Version 3.1 - Fixes in Bugs | 5/31/2026
+    Version 3.1 - Fixes in Bugs | 6/4/2026
 
 * Handled multi step
 * Subtraction mostly handled
