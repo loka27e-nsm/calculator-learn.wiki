@@ -12,7 +12,7 @@
 * Subtraction mostly handled
 
 ***     
-    Version 3.0 - Exponents and 2.1 Edge Case Handling | 5/31/2026
+###    Version 3.0 - Exponents and 2.1 Edge Case Handling | 5/31/2026
 
 * Exponents added
 * Edge case not handled
