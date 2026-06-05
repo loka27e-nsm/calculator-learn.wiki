@@ -1,4 +1,4 @@
-##    Version 4.0 - Parentheses, Help Function, and Potential Edge Case Handling
+###    Version 4.0 - Parentheses, Help Function, and Potential Edge Case Handling
 
 ***     
 ###    Version 3.1.1 Double Negatives Handled | 6/5/2026
@@ -12,7 +12,7 @@
 * Subtraction mostly handled
 
 ***     
-##    Version 3.0 - Exponents and 2.1 Edge Case Handling | 5/31/2026
+###    Version 3.0 - Exponents and 2.1 Edge Case Handling | 5/31/2026
 
 * Exponents added
 * Edge case not handled
@@ -24,7 +24,7 @@
 * Edge case not handled
      
 ***
-##     Version 2.0- Order of Operations and Edge Case Handling | 5/26/2026
+###     Version 2.0- Order of Operations and Edge Case Handling | 5/26/2026
 
 * Order of operations Implemented
 * Only one multiplication or division symbol can be in equation
@@ -32,7 +32,7 @@
 * Linear with multiple division/multiplication symbols will now bug
 
 ***  
-##      Version 1.0- Linear operations on four main operators | 4/24/2026
+###      Version 1.0- Linear operations on four main operators | 4/24/2026
 
 * Add, Subtract, Multiply, Divide allowed
 * Left to Right so far
