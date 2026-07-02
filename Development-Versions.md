@@ -1,7 +1,7 @@
-    Version 4.0 - Parentheses, Help Function, and Potential Edge Case Handling
+###    Version 4.0 - Parentheses, Help Function, and Potential Edge Case Handling
 
 ***     
-    Version 3.1.2 - Handling Double Negatives | 7/2/2026
+####    Version 3.1.2 - Handling Double Negatives | 7/2/2026
 
 * Fixed bug in double negatives
 
