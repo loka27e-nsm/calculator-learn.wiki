@@ -1,6 +1,11 @@
 ###    Version 4.0 - Parentheses, Help Function, and Potential Edge Case Handling
 
 ***     
+###    Version 3.1.2 - Handling Double Negatives | 7/2/2026
+
+* Fixed bug in double negatives
+
+***
 ###    Version 3.1.1 Double Negatives Handled | 6/5/2026
 
 * Double Negatives now work
