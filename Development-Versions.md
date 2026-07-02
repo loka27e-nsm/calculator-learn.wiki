@@ -1,4 +1,13 @@
+### Version 4.1 - Parentheses with All Operators, Help Function, and Potential Edge Case Handling
+
+***
 ###             Version 4.0 - Parentheses, Help Function, and Potential Edge Case Handling
+
+* Added Parentheses
+* Only adding can be done in Parantheses
+* Optimized adding/subtracting for future purposes
+* Help function not handled
+* Edge cases not handled
 
 ***     
 ###             Version 3.1.2 - Handling Double Negatives | 7/2/2026
